@@ -92,9 +92,19 @@ IMDb-Movie-Rating-Prediction/
 
 ## Installation
 
+Clone the repository:
+
 ```bash
-git clone <repository-url>
+git clone https://github.com/Subhra0309/IMDb-Movie-Rating-Prediction.git
+```
+Move into the project directory:
+
+```bash
 cd IMDb-Movie-Rating-Prediction
+```
+Install dependencies:
+
+```bash
 pip install -r requirements.txt
 ```
 
